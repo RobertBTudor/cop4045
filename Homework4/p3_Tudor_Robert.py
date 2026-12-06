@@ -43,8 +43,8 @@ def image_gen(filename: str, steps: int = 30) -> Iterator[np.ndarray]:
 
 
 fig = plt.figure()
-# create image plot and indicate this is animated. Start with an image.
-im = plt.imshow(image_load("florida-keys-800-480.jpg"), interpolation='none', animated=True)
+# create image plot. Start with an image.
+im = plt.imshow(image_load("florida-keys-800-480.jpg"), interpolation='none')
 
 # only one image is needed, its B/W version is made by image_gen:
 imggen = image_gen("florida-keys-800-480.jpg", steps=30)
